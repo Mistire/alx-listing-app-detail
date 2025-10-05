@@ -4,366 +4,201 @@ export const HERO_BG = "heroBg";
 
 export const FILTERS = ["Top Villa", "Self Check-in", "Countryside", "Mansion", "Apartments"];
 
-
-export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
+export const PROPERTYLISTINGSAMPLE: PropertyProps[] = [
   {
     name: "Villa Ocean Breeze",
-    address: {
-      state: "Seminyak",
-      city: "Bali",
-      country: "Indonesia"
-    },
+    image: "https://example.com/image1.jpg",
     rating: 4.89,
+    address: { state: "Seminyak", city: "Bali", country: "Indonesia" },
+    description: "Luxury beachfront villa with modern decor, private pool, and ocean views.",
     category: ["Luxury Villa", "Pool", "Free Parking"],
     price: 3200,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "4-6"
-    },
-    image: "https://example.com/image1.jpg",
-    discount: ""
+    offers: { bed: "3", shower: "3", occupants: "4-6" },
+    discount: "",
+    reviews: [
+      {
+        name: "Liam Carter",
+        avatar: "/images/avatar1.jpg",
+        rating: 5,
+        comment: "Absolutely stunning view — perfect for a peaceful getaway!",
+      },
+      {
+        name: "Sophia Zhang",
+        avatar: "/images/avatar2.jpg",
+        rating: 4,
+        comment: "Loved the ocean breeze, but Wi-Fi could be faster.",
+      },
+    ],
   },
   {
     name: "Mountain Escape Chalet",
-    address: {
-      state: "Aspen",
-      city: "Colorado",
-      country: "USA"
-    },
-    rating: 4.70,
-    category: ["Mountain View", "Fireplace", "Self Checkin"],
-    price: 1800,
-    offers: {
-      bed: "4",
-      shower: "2",
-      occupants: "5-7"
-    },
     image: "https://example.com/image2.jpg",
-    discount: "30"
+    rating: 4.7,
+    address: { state: "Aspen", city: "Colorado", country: "USA" },
+    description: "Cozy wooden chalet nestled in the Rockies with fireplace and scenic views.",
+    category: ["Mountain View", "Fireplace", "Self Check-in"],
+    price: 1800,
+    offers: { bed: "4", shower: "2", occupants: "5-7" },
+    discount: "30",
+    reviews: [
+      {
+        name: "Oliver Stone",
+        avatar: "/images/avatar3.jpg",
+        rating: 5,
+        comment: "A dream stay! The mountains look magical in the morning light.",
+      },
+    ],
   },
   {
     name: "Cozy Desert Retreat",
-    address: {
-      state: "Palm Springs",
-      city: "California",
-      country: "USA"
-    },
-    rating: 4.92,
-    category: ["Desert View", "Pet Friendly", "Self Checkin"],
-    price: 1500,
-    offers: {
-      bed: "2",
-      shower: "1",
-      occupants: "2-3"
-    },
     image: "https://example.com/image3.jpg",
-    discount: ""
+    rating: 4.92,
+    address: { state: "Palm Springs", city: "California", country: "USA" },
+    description: "Modern desert home with warm interiors and pet-friendly amenities.",
+    category: ["Desert View", "Pet Friendly", "Self Check-in"],
+    price: 1500,
+    offers: { bed: "2", shower: "1", occupants: "2-3" },
+    discount: "",
+    reviews: [
+      {
+        name: "Maya Johnson",
+        avatar: "/images/avatar4.jpg",
+        rating: 5,
+        comment: "Loved how peaceful and warm the place felt — pure desert bliss!",
+      },
+    ],
   },
   {
     name: "City Lights Penthouse",
-    address: {
-      state: "New York",
-      city: "New York",
-      country: "USA"
-    },
-    rating: 4.85,
-    category: ["City View", "Free WiFi", "24h Checkin"],
-    price: 4500,
-    offers: {
-      bed: "2",
-      shower: "2",
-      occupants: "2-4"
-    },
     image: "https://example.com/image4.jpg",
-    discount: "15"
+    rating: 4.85,
+    address: { state: "New York", city: "New York", country: "USA" },
+    description: "Elegant penthouse overlooking the skyline with floor-to-ceiling windows.",
+    category: ["City View", "Free WiFi", "24h Check-in"],
+    price: 4500,
+    offers: { bed: "2", shower: "2", occupants: "2-4" },
+    discount: "15",
+    reviews: [
+      {
+        name: "Ethan Brooks",
+        avatar: "/images/avatar5.jpg",
+        rating: 5,
+        comment: "Breathtaking view! Worth every penny.",
+      },
+    ],
   },
   {
     name: "Riverside Cabin",
-    address: {
-      state: "Queenstown",
-      city: "Otago",
-      country: "New Zealand"
-    },
+    image: "https://example.com/image5.jpg",
     rating: 4.77,
+    address: { state: "Queenstown", city: "Otago", country: "New Zealand" },
+    description: "Charming cabin by the river, ideal for nature lovers and kayaking enthusiasts.",
     category: ["Riverside", "Private Dock", "Free Kayaks"],
     price: 2800,
-    offers: {
-      bed: "3",
-      shower: "2",
-      occupants: "4-6"
-    },
-    image: "https://example.com/image5.jpg",
-    discount: "20"
+    offers: { bed: "3", shower: "2", occupants: "4-6" },
+    discount: "20",
+    reviews: [
+      {
+        name: "Ava Brown",
+        avatar: "/images/avatar6.jpg",
+        rating: 5,
+        comment: "Truly magical. We kayaked every morning — unforgettable experience!",
+      },
+    ],
   },
   {
     name: "Modern Beachfront Villa",
-    address: {
-      state: "Sidemen",
-      city: "Bali",
-      country: "Indonesia"
-    },
+    image: "https://example.com/image6.jpg",
     rating: 4.95,
+    address: { state: "Sidemen", city: "Bali", country: "Indonesia" },
+    description: "Stunning beachfront villa with a private chef and infinity pool.",
     category: ["Beachfront", "Private Pool", "Chef Service"],
     price: 5000,
-    offers: {
-      bed: "5",
-      shower: "4",
-      occupants: "8-10"
-    },
-    image: "https://example.com/image6.jpg",
-    discount: ""
+    offers: { bed: "5", shower: "4", occupants: "8-10" },
+    discount: "",
+    reviews: [
+      {
+        name: "Noah Patel",
+        avatar: "/images/avatar7.jpg",
+        rating: 5,
+        comment: "Unreal experience. Private chef was amazing!",
+      },
+    ],
   },
   {
     name: "Lakeside Chalet",
-    address: {
-      state: "Banff",
-      city: "Alberta",
-      country: "Canada"
-    },
+    image: "https://example.com/image7.jpg",
     rating: 4.65,
+    address: { state: "Banff", city: "Alberta", country: "Canada" },
+    description: "Quiet chalet beside the lake with hiking trails and beautiful views.",
     category: ["Lakeside", "Mountain View", "Hiking Trails"],
     price: 2300,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "4-5"
-    },
-    image: "https://example.com/image7.jpg",
-    discount: "10"
+    offers: { bed: "3", shower: "3", occupants: "4-5" },
+    discount: "10",
+    reviews: [
+      {
+        name: "Lucas White",
+        avatar: "/images/avatar8.jpg",
+        rating: 4,
+        comment: "Perfect for a family trip, loved the nearby trails!",
+      },
+    ],
   },
   {
     name: "Tropical Garden Villa",
-    address: {
-      state: "Koh Samui",
-      city: "Surat Thani",
-      country: "Thailand"
-    },
-    rating: 4.80,
-    category: ["Garden", "Free Parking", "Self Checkin"],
-    price: 2750,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "5-6"
-    },
     image: "https://example.com/image8.jpg",
-    discount: "25"
+    rating: 4.8,
+    address: { state: "Koh Samui", city: "Surat Thani", country: "Thailand" },
+    description: "A relaxing garden villa surrounded by lush tropical plants and privacy.",
+    category: ["Garden", "Free Parking", "Self Check-in"],
+    price: 2750,
+    offers: { bed: "3", shower: "3", occupants: "5-6" },
+    discount: "25",
+    reviews: [
+      {
+        name: "Emma Davis",
+        avatar: "/images/avatar9.jpg",
+        rating: 5,
+        comment: "The garden vibes were unmatched — super peaceful!",
+      },
+    ],
   },
   {
     name: "Urban Loft",
-    address: {
-      state: "Berlin",
-      city: "Berlin",
-      country: "Germany"
-    },
-    rating: 4.60,
-    category: ["City Center", "Free WiFi", "24h Checkin"],
-    price: 2000,
-    offers: {
-      bed: "2",
-      shower: "1",
-      occupants: "2-3"
-    },
     image: "https://example.com/image9.jpg",
-    discount: ""
+    rating: 4.6,
+    address: { state: "Berlin", city: "Berlin", country: "Germany" },
+    description: "Stylish loft apartment located in Berlin’s cultural hub.",
+    category: ["City Center", "Free WiFi", "24h Check-in"],
+    price: 2000,
+    offers: { bed: "2", shower: "1", occupants: "2-3" },
+    discount: "",
+    reviews: [
+      {
+        name: "Milo Richter",
+        avatar: "/images/avatar10.jpg",
+        rating: 4,
+        comment: "Trendy location — great for nightlife lovers.",
+      },
+    ],
   },
   {
     name: "Secluded Forest Cabin",
-    address: {
-      state: "Whistler",
-      city: "British Columbia",
-      country: "Canada"
-    },
-    rating: 4.72,
-    category: ["Secluded", "Hot Tub", "Self Checkin"],
-    price: 2600,
-    offers: {
-      bed: "4",
-      shower: "2",
-      occupants: "5-7"
-    },
     image: "https://example.com/image10.jpg",
-    discount: "40"
+    rating: 4.72,
+    address: { state: "Whistler", city: "British Columbia", country: "Canada" },
+    description: "Rustic forest cabin with a hot tub and complete privacy.",
+    category: ["Secluded", "Hot Tub", "Self Check-in"],
+    price: 2600,
+    offers: { bed: "4", shower: "2", occupants: "5-7" },
+    discount: "40",
+    reviews: [
+      {
+        name: "Hannah Green",
+        avatar: "/images/avatar11.jpg",
+        rating: 5,
+        comment: "So cozy! The hot tub under the stars was magical.",
+      },
+    ],
   },
-  {
-    name: "Cliffside Villa",
-    address: {
-      state: "Amalfi",
-      city: "Salerno",
-      country: "Italy"
-    },
-    rating: 4.93,
-    category: ["Cliffside", "Infinity Pool", "Sea View"],
-    price: 6000,
-    offers: {
-      bed: "4",
-      shower: "4",
-      occupants: "6-8"
-    },
-    image: "https://example.com/image11.jpg",
-    discount: "50"
-  },
-  {
-    name: "Coastal Escape Villa",
-    address: {
-      state: "Noosa",
-      city: "Queensland",
-      country: "Australia"
-    },
-    rating: 4.83,
-    category: ["Beachfront", "Pet Friendly", "Free Parking"],
-    price: 3400,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "4-6"
-    },
-    image: "https://example.com/image12.jpg",
-    discount: ""
-  },
-  {
-    name: "Historical Villa",
-    address: {
-      state: "Florence",
-      city: "Tuscany",
-      country: "Italy"
-    },
-    rating: 4.67,
-    category: ["Historical", "Free Breakfast", "Self Checkin"],
-    price: 2700,
-    offers: {
-      bed: "2",
-      shower: "2",
-      occupants: "2-4"
-    },
-    image: "https://example.com/image13.jpg",
-    discount: "35"
-  },
-  {
-    name: "Downtown Apartment",
-    address: {
-      state: "Tokyo",
-      city: "Tokyo",
-      country: "Japan"
-    },
-    rating: 4.81,
-    category: ["City Center", "Free WiFi", "Public Transport"],
-    price: 2200,
-    offers: {
-      bed: "1",
-      shower: "1",
-      occupants: "2"
-    },
-    image: "https://example.com/image14.jpg",
-    discount: ""
-  },
-  {
-    name: "Luxury Safari Lodge",
-    address: {
-      state: "Serengeti",
-      city: "Mara",
-      country: "Tanzania"
-    },
-    rating: 4.97,
-    category: ["Safari", "Guided Tours", "Free Breakfast"],
-    price: 4500,
-    offers: {
-      bed: "4",
-      shower: "4",
-      occupants: "6-8"
-    },
-    image: "https://example.com/image15.jpg",
-    discount: "20"
-  },
-  {
-    name: "Countryside Cottage",
-    address: {
-      state: "Cotswolds",
-      city: "Gloucestershire",
-      country: "UK"
-    },
-    rating: 4.58,
-    category: ["Countryside", "Fireplace", "Self Checkin"],
-    price: 1800,
-    offers: {
-      bed: "2",
-      shower: "1",
-      occupants: "2-4"
-    },
-    image: "https://example.com/image16.jpg",
-    discount: "25"
-  },
-  {
-    name: "Riverfront Mansion",
-    address: {
-      state: "Paris",
-      city: "Île-de-France",
-      country: "France"
-    },
-    rating: 4.86,
-    category: ["Riverfront", "Private Garden", "Self Checkin"],
-    price: 5000,
-    offers: {
-      bed: "4",
-      shower: "3",
-      occupants: "6-8"
-    },
-    image: "https://example.com/image17.jpg",
-    discount: "30"
-  },
-  {
-    name: "Ski Chalet",
-    address: {
-      state: "Zermatt",
-      city: "Valais",
-      country: "Switzerland"
-    },
-    rating: 4.75,
-    category: ["Mountain View", "Ski Access", "Fireplace"],
-    price: 3900,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "4-5"
-    },
-    image: "https://example.com/image18.jpg",
-    discount: ""
-  },
-  {
-    name: "Island Paradise Villa",
-    address: {
-      state: "Mahe",
-      city: "Victoria",
-      country: "Seychelles"
-    },
-    rating: 4.98,
-    category: ["Beachfront", "Private Pool", "Chef Service"],
-    price: 6500,
-    offers: {
-      bed: "5",
-      shower: "5",
-      occupants: "8-10"
-    },
-    image: "https://example.com/image19.jpg",
-    discount: "60"
-  },
-  {
-    name: "Clifftop Retreat",
-    address: {
-      state: "Cape Town",
-      city: "Western Cape",
-      country: "South Africa"
-    },
-    rating: 4.78,
-    category: ["Ocean View", "Private Pool", "Self Checkin"],
-    price: 4100,
-    offers: {
-      bed: "3",
-      shower: "3",
-      occupants: "4-5"
-    },
-    image: "https://example.com/image20.jpg",
-    discount: ""
-  }
 ];
